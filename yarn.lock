@@ -3358,9 +3358,9 @@ jsii-rosetta@~5.9.0:
     yargs "^17.7.3"
 
 jsii@~5.9.0, jsii@~5.9.1:
-  version "5.9.62"
-  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.62.tgz#5961d6df7799f7aae7ff0594c5debb9eec3c4bbb"
-  integrity sha512-mpOv9kry2xKtVzc/29giVN2W1uTNo82XJ74sSmsJKHveUD4n3CbEEwZIP32ugznjr7B8Zdlz9yf5wFqhaJOB5g==
+  version "5.9.63"
+  resolved "https://registry.yarnpkg.com/jsii/-/jsii-5.9.63.tgz#44b543494bb0531a524f0a3904a2321f4a7fe8fe"
+  integrity sha512-LjHF5zG29FJoTtdbimc/b86LZAbJ+x9srqxh+skf9M837i+ug9blQ7XYSylQb38KAZDgZns0+29ghZ7t4VjvLQ==
   dependencies:
     "@jsii/check-node" "1.143.0"
     "@jsii/spec" "1.143.0"
